@@ -35,13 +35,13 @@ Working with obfuscated Lua often means hunting through scattered files, unknown
 
 ## Collection
 
-There are currently **353 Lua files** in the repository, including three standalone files in the root.
+There are currently **432 Lua files** in the repository, including three standalone files in the root.
 
 | Obfuscator | Available sample sets | Samples |
 | --- | --- | ---: |
 | [Centurion](./Centurion/) | 5.2, 6.0, 6.1, 6.2, 6.3, 6.3.2 | 71 |
 | [Fulcrum](./Fulcrum/) | Fulcrum samples | 53 |
-| [Luraph](./Luraph/) | 14.1–14.9, 15.0–15.2 | 155 |
+| [Luraph](./Luraph/) | 14.1–14.9, 15.0–15.2 | 234 |
 | [MoonVeil](./MoonVeil/) | 2.1.1 | 13 |
 | [Voltfuscator](./Voltfuscator/) | 7.5–8.0, including Nyx sets | 58 |
 
